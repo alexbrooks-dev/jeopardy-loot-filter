@@ -2,7 +2,7 @@
 
 Personal RuneLite Loot Filters project, based on the Rikten-derived filter selected in the saved Jeopardy profile.
 
-[GitHub repository](https://github.com/jeopardy-brooks/jeopardy-loot-filter) · [Raw filter URL for import](https://raw.githubusercontent.com/jeopardy-brooks/jeopardy-loot-filter/main/filter.rs2f)
+[GitHub repository](https://github.com/alexbrooks-dev/jeopardy-loot-filter) · [Raw filter URL for import](https://raw.githubusercontent.com/alexbrooks-dev/jeopardy-loot-filter/main/filter.rs2f)
 
 ## Files
 
