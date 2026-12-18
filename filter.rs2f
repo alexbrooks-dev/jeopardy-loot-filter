@@ -5477,31 +5477,31 @@ label: Beginner clue
 type: style
 label: Easy clue
 */
-#define VAR_CLUE_EASY_CUSTOMSTYLE hidden = false;textColor = "#00ff00";backgroundColor = "#beb287";borderColor = "#00ff00";menuTextColor = "#29802d";showLootbeam = true;showDespawn = true;
+#define VAR_CLUE_EASY_CUSTOMSTYLE hidden = false;textColor = "#00ff00";backgroundColor = "#beb287";borderColor = "#00ff00";menuTextColor = "#29802d";showLootbeam = true;hideOverlay = true;
 
 /*@ define:input:clues
 type: style
 label: Medium clue
 */
-#define VAR_CLUE_MEDIUM_CUSTOMSTYLE hidden = false;textColor = "#00ffff";backgroundColor = "#beb287";borderColor = "#00ffff";menuTextColor = "#569699";showLootbeam = true;showDespawn = true;
+#define VAR_CLUE_MEDIUM_CUSTOMSTYLE hidden = false;textColor = "#00ffff";backgroundColor = "#beb287";borderColor = "#00ffff";menuTextColor = "#569699";showLootbeam = true;hideOverlay = true;
 
 /*@ define:input:clues
 type: style
 label: Hard clue
 */
-#define VAR_CLUE_HARD_CUSTOMSTYLE hidden = false;textColor = "#ff00ff";backgroundColor = "#beb287";borderColor = "#ff00ff";menuTextColor = "#833798";showLootbeam = true;showDespawn = true;
+#define VAR_CLUE_HARD_CUSTOMSTYLE hidden = false;textColor = "#ff00ff";backgroundColor = "#beb287";borderColor = "#ff00ff";menuTextColor = "#833798";showLootbeam = true;hideOverlay = true;
 
 /*@ define:input:clues
 type: style
 label: Elite clue
 */
-#define VAR_CLUE_ELITE_CUSTOMSTYLE hidden = false;textColor = "#ffff00";backgroundColor = "#beb287";borderColor = "#ffff00";menuTextColor = "#bda518";showLootbeam = true;showDespawn = true;
+#define VAR_CLUE_ELITE_CUSTOMSTYLE hidden = false;textColor = "#ffff00";backgroundColor = "#beb287";borderColor = "#ffff00";menuTextColor = "#bda518";showLootbeam = true;hideOverlay = true;
 
 /*@ define:input:clues
 type: style
 label: Master clue
 */
-#define VAR_CLUE_MASTER_CUSTOMSTYLE hidden = false;textColor = "#ff0000";backgroundColor = "#beb287";borderColor = "#ff0000";menuTextColor = "#9b3026";showLootbeam = true;showDespawn = true;
+#define VAR_CLUE_MASTER_CUSTOMSTYLE hidden = false;textColor = "#ff0000";backgroundColor = "#beb287";borderColor = "#ff0000";menuTextColor = "#9b3026";showLootbeam = true;hideOverlay = true;
 
 
 rule (name:["scroll box (beginner)", "clue scroll (beginner)", "reward casket (beginner)", "challenge scroll (beginner)"]) {
